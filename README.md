@@ -1,16 +1,33 @@
-## Hi there 👋
+# Trevor Barnett
 
-<!--
-**Trevor-Barnett-Systems/Trevor-Barnett-Systems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems & Network Technician | Security+  
+Interests: Linux, Ansible, Python, Networking, Automation, Homelabs
 
-Here are some ideas to get you started:
+## Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Systems & Network Technician with hands-on experience in:
+- Network cabling and infrastructure
+- IP cameras and access control systems
+- Linux systems and basic administration
+- Troubleshooting hardware and network issues
+
+I’m currently focused on building automation, homelabs, and security-focused projects to move deeper into systems, network, and security roles.
+
+## What I'm working on
+- Linux hardening and automation
+- Ansible labs for system administration
+- Homelab network and security projects
+- Python scripts for IT and security tasks
+
+## Goals
+- Move into systems / network / security roles
+- Build real-world, documented projects
+- Automate everything I can
+
+## Tech Stack
+- Linux (Ubuntu, Alma, Rocky, Kali, Parrot, Endeavour)
+- Ansible
+- Python
+- C
+- Networking and firewalls
+- Virtualization and homelabs
